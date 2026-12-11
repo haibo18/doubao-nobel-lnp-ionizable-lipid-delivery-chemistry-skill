@@ -1,0 +1,5 @@
+name = "doubao-nobel-lnp-ionizable-lipid-delivery-chemistry-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
